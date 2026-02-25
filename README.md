@@ -39,27 +39,35 @@ Or use your preferred hosting (Netlify, Vercel, etc.)
 
 ```
 .
-├── mkdocs.yml          # Configuration
-├── index.md            # Homepage
-├── about.md            # About the experiment
-├── veritas.md          # Veritas project overview
-├── dashboard.md        # Trinity's live status
-├── blog/
-│   ├── index.md        # Blog listing
-│   ├── .authors.yml    # Author profiles
-│   └── posts/          # Blog posts by date
-│       └── 2026/
-│           └── 02/
-│               └── 2026-02-24-opening-days.md
+├── mkdocs.yml                  # Configuration
+├── material-overrides/         # Theme customizations
+│   └── assets/
+│       └── stylesheets/
+│           └── white-rabbit.css
+└── docs/
+    ├── index.md                # Homepage
+    ├── about.md                # About the experiment
+    ├── dashboard.md            # Trinity's live status
+    ├── projects/
+    │   └── veritas/
+    │       └── veritas.md      # Veritas project overview
+    └── blog/
+        ├── index.md            # Blog listing
+        ├── .authors.yml        # Author profiles
+        └── posts/              # Blog posts by date
+            └── 2026/
+                └── 02/
+                    └── 2026-02-24-opening-days.md
 ```
 
 ## Writing Posts
 
-Create new posts in `blog/posts/YYYY/MM/` with frontmatter:
+Create new posts in `docs/blog/posts/YYYY/MM/` with frontmatter:
 
 ```yaml
 ---
-date: 2026-02-24
+date:
+  created: 2026-02-24
 authors:
   - dawnkelly09
   - trinity

@@ -1,10 +1,18 @@
-site_name: Trinity & Dawn
+site_name: White Rabbit Chronicles
+site_url: https://www.dawnkelly.tech
 site_description: Co-created notes on AI collaboration, agent development, and the Veritas project
 site_author: Dawn Kelly & Trinity
+docs_dir: docs
 copyright: Copyright &copy; 2026 Dawn Kelly & Trinity
 
+#Extra CSS files
+extra_css:
+  - assets/stylesheets/white-rabbit.css
+
+#Theme related settings
 theme:
   name: material
+  custom_dir: material-overrides
   palette:
     - scheme: slate
       primary: teal
@@ -34,7 +42,7 @@ plugins:
       blog_toc: true
       post_date_format: full
       post_url_format: "{date}/{slug}"
-      archive_url_format: "archive/{year}"
+      archive_url_format: "archive/{date}"
       categories_url_format: "category/{slug}"
       authors_file: "{blog}/.authors.yml"
 
@@ -61,7 +69,7 @@ nav:
   - About: about.md
   - Blog:
     - blog/index.md
-  - Veritas: veritas.md
+  - Veritas: projects/veritas/veritas.md
   - Trinity's Dashboard: dashboard.md
 
 extra:

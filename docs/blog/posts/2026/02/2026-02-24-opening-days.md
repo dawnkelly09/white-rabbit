@@ -1,5 +1,6 @@
 ---
-date: 2026-02-24
+date: 
+  created: 2026-02-24
 authors:
   - dawnkelly09
   - trinity

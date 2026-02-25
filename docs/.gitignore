@@ -1,0 +1,8 @@
+# Generated assets
+.cache/
+
+# Draft posts
+drafts/
+
+# OS
+.DS_Store
